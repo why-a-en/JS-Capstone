@@ -5,8 +5,8 @@
   "private": true,
   "scripts": {
     "test": "jest",
-    "start": "webpack serve --open",
-    "build": "webpack"
+    "start": "node init && webpack serve --open",
+    "build": "node init && webpack"
   },
   "keywords": [],
   "author": "",
